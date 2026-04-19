@@ -13,3 +13,4 @@ cat > .gitignore << 'EOF'
 *.tmp
 *.user
 EOF
+echo "/Library/" >> .gitignore
